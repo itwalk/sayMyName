@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+
+# Xcode user state and local build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+build/
+*.xcarchive
+*.dSYM
+
+# Release artifacts
+dist/
+*.app
+*.dmg
+*.pkg
+*.zip
+
+# Local models and downloaded archives
+Models/
+*.onnx
+*.mlmodelc
+*.tar.bz2
+
+# Local configuration and credentials
+.env
+.env.*
+paseo.json
+*.p12
+*.cer
+*.mobileprovision
+Secrets.xcconfig
+*.pem
+*.p8
+*.key
+*.provisionprofile
+*.xcresult
+history.json
+dictionary.json
+app-profiles.json

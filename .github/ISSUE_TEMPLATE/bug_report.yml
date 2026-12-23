@@ -1,0 +1,68 @@
+name: Bug report
+description: Report reproducible incorrect behavior
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include API keys, private transcripts, recordings, or personal data.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 14.7
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Mac model and chip
+      placeholder: MacBook Air, Apple M2
+    validations:
+      required: true
+  - type: dropdown
+    id: asr
+    attributes:
+      label: ASR engine
+      options:
+        - SenseVoice Small
+        - WhisperKit
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: refinement
+    attributes:
+      label: Refinement mode
+      options:
+        - Local only
+        - Smart LLM
+        - Always refine
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: Describe the shortest sequence that reproduces the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed API keys, private transcripts, recordings, and personal information.
+          required: true

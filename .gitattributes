@@ -1,0 +1,12 @@
+* text=auto
+*.swift text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+*.plist text eol=lf
+*.pbxproj text eol=lf
+# Preserve upstream notice bytes for the release manifest.
+licenses/*.txt -text
+# Internal development notes never ship in source archives.
+docs/AGENT_DEV_SPEC.md export-ignore

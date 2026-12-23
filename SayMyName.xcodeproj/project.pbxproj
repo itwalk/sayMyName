@@ -1,0 +1,467 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000082 = {isa = PBXBuildFile; fileRef = B00000000000000000000082; };
+		A00000000000000000000001 /* SayMyNameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* SayMyNameApp.swift */; };
+		A00000000000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* Models.swift */; };
+		A00000000000000000000003 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* SettingsStore.swift */; };
+		A00000000000000000000004 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* KeychainStore.swift */; };
+		A00000000000000000000005 /* PermissionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* PermissionService.swift */; };
+		A00000000000000000000006 /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* AudioRecorder.swift */; };
+		A00000000000000000000007 /* FnHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* FnHotKeyManager.swift */; };
+		A00000000000000000000008 /* WhisperKitASREngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* WhisperKitASREngine.swift */; };
+		A00000000000000000000009 /* LLMClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* LLMClient.swift */; };
+		A00000000000000000000081 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000081 /* SetupView.swift */; };
+		A00000000000000000000080 /* ModelInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000080 /* ModelInstaller.swift */; };
+		A0000000000000000000000A /* SmartRefinementPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* SmartRefinementPolicy.swift */; };
+		A0000000000000000000000B /* TextInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* TextInjector.swift */; };
+		A0000000000000000000000C /* DictationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* DictationCoordinator.swift */; };
+		A0000000000000000000000D /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* MenuBarView.swift */; };
+		A0000000000000000000000E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* SettingsView.swift */; };
+		A0000000000000000000000F /* WhisperKit in Frameworks */ = {isa = PBXBuildFile; productRef = F00000000000000000000002 /* WhisperKit */; };
+		A00000000000000000000010 /* SenseVoiceASREngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* SenseVoiceASREngine.swift */; };
+		A00000000000000000000014 /* SenseVoiceModelLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* SenseVoiceModelLocator.swift */; };
+		A00000000000000000000015 /* TranscriptHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* TranscriptHistoryStore.swift */; };
+		A00000000000000000000016 /* PersonalDictionaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000017 /* PersonalDictionaryStore.swift */; };
+		A00000000000000000000017 /* SpeechSegmenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000018 /* SpeechSegmenter.swift */; };
+		A00000000000000000000018 /* AppProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000019 /* AppProfileStore.swift */; };
+		A00000000000000000000019 /* SelectionReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001A /* SelectionReader.swift */; };
+		A00000000000000000000011 /* sherpa-onnx in Frameworks */ = {isa = PBXBuildFile; productRef = F00000000000000000000004 /* sherpa-onnx */; };
+		A00000000000000000000012 /* DictationOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000013 /* DictationOverlay.swift */; };
+		A00000000000000000000013 /* DictationTriggerStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000014 /* DictationTriggerStateMachine.swift */; };
+		AB0000000000000000000014 = {isa = PBXBuildFile; fileRef = AB0000000000000000000001; };
+		AB0000000000000000000015 = {isa = PBXBuildFile; fileRef = B00000000000000000000002; };
+		AB0000000000000000000016 = {isa = PBXBuildFile; fileRef = B00000000000000000000005; };
+		AB0000000000000000000017 = {isa = PBXBuildFile; fileRef = B00000000000000000000006; };
+		AB0000000000000000000018 = {isa = PBXBuildFile; fileRef = B0000000000000000000000B; };
+		AB0000000000000000000019 = {isa = PBXBuildFile; fileRef = B0000000000000000000000A; };
+		AB000000000000000000001A = {isa = PBXBuildFile; fileRef = B00000000000000000000009; };
+		AB000000000000000000001B = {isa = PBXBuildFile; fileRef = B00000000000000000000014; };
+		AB000000000000000000001C = {isa = PBXBuildFile; fileRef = B00000000000000000000015; };
+		AB000000000000000000001D = {isa = PBXBuildFile; fileRef = B00000000000000000000007; };
+		AB000000000000000000001E = {isa = PBXBuildFile; fileRef = B00000000000000000000003; };
+		AB000000000000000000001F = {isa = PBXBuildFile; fileRef = B00000000000000000000016; };
+		AB0000000000000000000020 = {isa = PBXBuildFile; fileRef = B00000000000000000000017; };
+		AB0000000000000000000021 = {isa = PBXBuildFile; fileRef = B00000000000000000000018; };
+		AB0000000000000000000022 = {isa = PBXBuildFile; fileRef = B00000000000000000000019; };
+		AB0000000000000000000023 = {isa = PBXBuildFile; fileRef = B0000000000000000000001A; };
+/* End PBXBuildFile section */
+
+/* Begin PBXVariantGroup section */
+		B00000000000000000000082 = {isa = PBXVariantGroup; children = (B00000000000000000000083, B00000000000000000000084,); name = Localizable.strings; sourceTree = "<group>"; };
+/* End PBXVariantGroup section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000083 = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B00000000000000000000084 = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000001 /* SayMyNameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SayMyNameApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* PermissionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionService.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* AudioRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorder.swift; sourceTree = "<group>"; };
+		B00000000000000000000007 /* FnHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FnHotKeyManager.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* WhisperKitASREngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperKitASREngine.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* LLMClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMClient.swift; sourceTree = "<group>"; };
+		B00000000000000000000081 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		B00000000000000000000080 /* ModelInstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelInstaller.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* SmartRefinementPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartRefinementPolicy.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* TextInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextInjector.swift; sourceTree = "<group>"; };
+		B0000000000000000000000C /* DictationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationCoordinator.swift; sourceTree = "<group>"; };
+		B0000000000000000000000D /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B00000000000000000000010 /* SayMyName.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SayMyName.entitlements; sourceTree = "<group>"; };
+		B00000000000000000000011 /* SayMyName.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SayMyName.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000012 /* SenseVoiceASREngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SenseVoiceASREngine.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* DictationOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationOverlay.swift; sourceTree = "<group>"; };
+		B00000000000000000000014 /* DictationTriggerStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationTriggerStateMachine.swift; sourceTree = "<group>"; };
+		AB0000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SayMyNameTests/PhaseZeroTests.swift; sourceTree = SOURCE_ROOT; };
+		AB0000000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = SayMyNameTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000015 /* SenseVoiceModelLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SenseVoiceModelLocator.swift; sourceTree = "<group>"; };
+		B00000000000000000000016 /* TranscriptHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptHistoryStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000017 /* PersonalDictionaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalDictionaryStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000018 /* SpeechSegmenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechSegmenter.swift; sourceTree = "<group>"; };
+		B00000000000000000000019 /* AppProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppProfileStore.swift; sourceTree = "<group>"; };
+		B0000000000000000000001A /* SelectionReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionReader.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000F /* WhisperKit in Frameworks */,
+				A00000000000000000000011 /* sherpa-onnx in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000001,
+				D00000000000000000000002 /* SayMyName */,
+				D00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D00000000000000000000002 /* SayMyName */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* SayMyNameApp.swift */,
+				B00000000000000000000002 /* Models.swift */,
+				B00000000000000000000003 /* SettingsStore.swift */,
+				B00000000000000000000004 /* KeychainStore.swift */,
+				B00000000000000000000005 /* PermissionService.swift */,
+				B00000000000000000000006 /* AudioRecorder.swift */,
+				B00000000000000000000007 /* FnHotKeyManager.swift */,
+				B00000000000000000000014 /* DictationTriggerStateMachine.swift */,
+				B00000000000000000000008 /* WhisperKitASREngine.swift */,
+				B00000000000000000000012 /* SenseVoiceASREngine.swift */,
+				B00000000000000000000015 /* SenseVoiceModelLocator.swift */,
+				B00000000000000000000016 /* TranscriptHistoryStore.swift */,
+				B00000000000000000000017 /* PersonalDictionaryStore.swift */,
+				B00000000000000000000018 /* SpeechSegmenter.swift */,
+				B00000000000000000000019 /* AppProfileStore.swift */,
+				B0000000000000000000001A /* SelectionReader.swift */,
+				B00000000000000000000009 /* LLMClient.swift */,
+				B00000000000000000000081 /* SetupView.swift */,
+				B00000000000000000000080 /* ModelInstaller.swift */,
+				B00000000000000000000082,
+				B0000000000000000000000A /* SmartRefinementPolicy.swift */,
+				B0000000000000000000000B /* TextInjector.swift */,
+				B0000000000000000000000C /* DictationCoordinator.swift */,
+				B00000000000000000000013 /* DictationOverlay.swift */,
+				B0000000000000000000000D /* MenuBarView.swift */,
+				B0000000000000000000000E /* SettingsView.swift */,
+				B0000000000000000000000F /* Info.plist */,
+				B00000000000000000000010 /* SayMyName.entitlements */,
+			);
+			path = SayMyName;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000011 /* SayMyName.app */,
+				AB0000000000000000000002,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* SayMyName */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000000000000000000002 /* Build configuration list for PBXNativeTarget "SayMyName" */;
+			buildPhases = (
+				C00000000000000000000004 /* Repair ONNX Runtime Framework */,
+				C00000000000000000000002 /* Sources */,
+				C00000000000000000000001 /* Frameworks */,
+				C00000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SayMyName;
+			packageProductDependencies = (
+				F00000000000000000000002 /* WhisperKit */,
+				F00000000000000000000004 /* sherpa-onnx */,
+			);
+			productName = SayMyName;
+			productReference = B00000000000000000000011 /* SayMyName.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AB0000000000000000000007 /* SayMyNameTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB0000000000000000000006;
+			buildPhases = (AB0000000000000000000003,);
+			buildRules = ();
+			dependencies = ();
+			name = SayMyNameTests;
+			productName = SayMyNameTests;
+			productReference = AB0000000000000000000002;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					E00000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = E00000000000000000000004 /* Build configuration list for PBXProject "SayMyName" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = D00000000000000000000001;
+			packageReferences = (
+				F00000000000000000000001 /* XCRemoteSwiftPackageReference "argmax-oss-swift" */,
+				F00000000000000000000003 /* XCRemoteSwiftPackageReference "sherpa-onnx" */,
+			);
+			productRefGroup = D00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB0000000000000000000007,
+				E00000000000000000000001 /* SayMyName */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C00000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000082,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C00000000000000000000004 /* Repair ONNX Runtime Framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Repair ONNX Runtime Framework";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nFRAMEWORK=\"${BUILD_DIR}/../../SourcePackages/artifacts/onnxruntime-libs/OnnxruntimeMacOS/onnxruntime.xcframework/macos-arm64_x86_64/onnxruntime.framework\"\nif [ -d \"${FRAMEWORK}/Versions/A\" ]; then\n    if [ ! -L \"${FRAMEWORK}/Versions/Current\" ]; then\n        /bin/rm -rf \"${FRAMEWORK}/Versions/Current\"\n        /bin/ln -s A \"${FRAMEWORK}/Versions/Current\"\n    fi\n    if [ ! -L \"${FRAMEWORK}/Resources\" ]; then\n        /bin/rm -rf \"${FRAMEWORK}/Resources\"\n        /bin/ln -s Versions/Current/Resources \"${FRAMEWORK}/Resources\"\n    fi\n    if [ ! -L \"${FRAMEWORK}/onnxruntime\" ]; then\n        /bin/rm -f \"${FRAMEWORK}/onnxruntime\"\n        /bin/ln -s Versions/Current/onnxruntime \"${FRAMEWORK}/onnxruntime\"\n    fi\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* SayMyNameApp.swift in Sources */,
+				A00000000000000000000002 /* Models.swift in Sources */,
+				A00000000000000000000003 /* SettingsStore.swift in Sources */,
+				A00000000000000000000004 /* KeychainStore.swift in Sources */,
+				A00000000000000000000005 /* PermissionService.swift in Sources */,
+				A00000000000000000000006 /* AudioRecorder.swift in Sources */,
+				A00000000000000000000007 /* FnHotKeyManager.swift in Sources */,
+				A00000000000000000000008 /* WhisperKitASREngine.swift in Sources */,
+				A00000000000000000000009 /* LLMClient.swift in Sources */,
+				A00000000000000000000081 /* SetupView.swift in Sources */,
+				A00000000000000000000080 /* ModelInstaller.swift in Sources */,
+				A0000000000000000000000A /* SmartRefinementPolicy.swift in Sources */,
+				A0000000000000000000000B /* TextInjector.swift in Sources */,
+				A0000000000000000000000C /* DictationCoordinator.swift in Sources */,
+				A0000000000000000000000D /* MenuBarView.swift in Sources */,
+				A0000000000000000000000E /* SettingsView.swift in Sources */,
+				A00000000000000000000010 /* SenseVoiceASREngine.swift in Sources */,
+				A00000000000000000000014 /* SenseVoiceModelLocator.swift in Sources */,
+				A00000000000000000000015 /* TranscriptHistoryStore.swift in Sources */,
+				A00000000000000000000016 /* PersonalDictionaryStore.swift in Sources */,
+				A00000000000000000000017 /* SpeechSegmenter.swift in Sources */,
+				A00000000000000000000018 /* AppProfileStore.swift in Sources */,
+				A00000000000000000000019 /* SelectionReader.swift in Sources */,
+				A00000000000000000000012 /* DictationOverlay.swift in Sources */,
+				A00000000000000000000013 /* DictationTriggerStateMachine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB0000000000000000000003 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AB0000000000000000000014, AB0000000000000000000015, AB0000000000000000000016, AB0000000000000000000017, AB0000000000000000000018, AB0000000000000000000019, AB000000000000000000001A, AB000000000000000000001B, AB000000000000000000001C, AB000000000000000000001D, AB000000000000000000001E, AB000000000000000000001F, AB0000000000000000000020, AB0000000000000000000021, AB0000000000000000000022, AB0000000000000000000023,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		E00000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SayMyName/SayMyName.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SayMyName/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saymyname.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E00000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SayMyName/SayMyName.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SayMyName/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saymyname.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AB0000000000000000000004 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saymyname.mac.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AB0000000000000000000005 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saymyname.mac.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E00000000000000000000002 /* Build configuration list for PBXNativeTarget "SayMyName" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000000000000000000007 /* Debug */,
+				E00000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E00000000000000000000004 /* Build configuration list for PBXProject "SayMyName" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000000000000000000005 /* Debug */,
+				E00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB0000000000000000000006 = {isa = XCConfigurationList; buildConfigurations = (AB0000000000000000000004, AB0000000000000000000005,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F00000000000000000000001 /* XCRemoteSwiftPackageReference "argmax-oss-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/argmaxinc/argmax-oss-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.0;
+			};
+		};
+		F00000000000000000000003 /* XCRemoteSwiftPackageReference "sherpa-onnx" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/k2-fsa/sherpa-onnx.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.13.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F00000000000000000000002 /* WhisperKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F00000000000000000000001 /* XCRemoteSwiftPackageReference "argmax-oss-swift" */;
+			productName = WhisperKit;
+		};
+		F00000000000000000000004 /* sherpa-onnx */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F00000000000000000000003 /* XCRemoteSwiftPackageReference "sherpa-onnx" */;
+			productName = "sherpa-onnx";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E00000000000000000000003 /* Project object */;
+}

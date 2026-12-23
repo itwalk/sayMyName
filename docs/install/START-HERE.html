@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>SayMyName · 安装与首次使用 / First launch</title>
+<style>
+:root{color-scheme:light dark}body{font:16px/1.65 -apple-system,BlinkMacSystemFont,sans-serif;max-width:700px;margin:5vh auto;padding:0 24px 64px}
+h1{font-size:36px;letter-spacing:-1px;margin:0}small,a{color:#6154c8}header{display:flex;align-items:center;justify-content:space-between}
+article{padding:16px 22px;background:#8974e512;border-radius:16px;margin:18px 0}li{padding:5px}section{padding-top:16px}
+aside{border-left:4px solid #d99113;padding:4px 14px}kbd{border:1px solid #8888;padding:2px 6px;border-radius:5px}
+@media(prefers-color-scheme:dark){small,a{color:#bdb6ff}}
+</style>
+<header><h1>SayMyName</h1><a href="#en">English ↓</a></header>
+<small>0.1.0 ALPHA　 /　 Apple Silicon　 /　 macOS 14+</small>
+<section>
+<h2>从这里开始</h2>
+<aside>此版本使用临时签名，未经 Apple 公证。请确认来自可信发布页并核对 SHA-256。遇到文件损坏、恶意软件警告或校验不符时，请停止安装。</aside>
+<article><b>① 拖入应用程序　→　② 打开应用　→　③ 下载语音模型</b></article>
+<ol>
+<li>把 SayMyName 拖到旁边的 Applications。推出磁盘映像，从「应用程序」打开 SayMyName。</li>
+<li>若仅因无法验证开发者而被拦截，确认来源可信后，在一小时内打开「系统设置 → 隐私与安全性」，找到 SayMyName，选择「仍要打开」，按提示验证。不要关闭系统安全保护。</li>
+<li>从菜单栏波形图标打开「使用引导…」。选择 SenseVoice Small，阅读并接受条款，点击「下载并安装」。首次下载需联网，模型约 228 MB。</li>
+<li>允许麦克风和辅助功能。默认右 Option 还需输入监控。改用 ⌥ + 空格可以免去输入监控。若系统要求退出并重新打开，请照做。</li>
+<li>试说后点击「完成」，无需填写 API 密钥。打开备忘录，按住<kbd>右 ⌥</kbd>说话，松开输入。双击锁定后再按一次结束。⌥ + 空格模式点按开始、再按结束。</li>
+</ol>
+<p>应用没有 Dock 图标。更新后若快捷键或粘贴失效，请在隐私与安全性中重新检查权限。启用 AI 会把文本和词典提示发送到你选择的服务。</p>
+</section>
+<section id="en" lang="en">
+<h2>First launch</h2>
+<aside>This ad hoc signed build has no Developer ID or Apple notarization. Verify the source and SHA-256 first. Stop if the checksum differs or macOS reports damage or malware.</aside>
+<ol>
+<li>Drag SayMyName to Applications, eject the disk image and launch from Applications.</li>
+<li>If macOS only reports an unidentified developer, confirm you trust the download. Within an hour, open System Settings → Privacy &amp; Security, find SayMyName, click Open Anyway and authenticate. Keep system security enabled.</li>
+<li>Choose Setup from the menu bar waveform. Select SenseVoice Small, review the terms and download the model (about 228 MB). Internet access is needed for setup.</li>
+<li>Allow Microphone and Accessibility. Right Option also needs Input Monitoring. Choose Option + Space to skip that permission. Quit and reopen if prompted.</li>
+<li>Try dictation and click Finish. No API key is required. In Notes, hold <kbd>Right ⌥</kbd> to talk and release to paste. Double-tap to lock and tap once to finish. Option + Space toggles recording.</li>
+</ol>
+<p>Look in the menu bar, not the Dock. Recheck permissions after updates. Optional AI sends text and vocabulary hints to the selected provider.</p>
+</section></html>

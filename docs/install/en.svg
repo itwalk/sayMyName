@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="368" viewBox="0 0 1000 368" role="img" aria-labelledby="title">
+<title id="title">Drag to Applications, check Privacy and Security, then set up dictation</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",Arial,sans-serif;fill:#182244;font-size:17px}.head{font-size:21px;font-weight:650}.dim{font-size:15px;fill:#4a5778}.btn{fill:white;font-size:16px;font-weight:600}.num{font-weight:700;fill:#5252c4}</style>
+<rect width="1000" height="368" rx="22" fill="#eef1fa"/>
+<text x="30" y="38" class="head">SayMyName</text>
+<text x="967" y="37" text-anchor="end" class="dim">Illustrated setup  ·  macOS 14+  /  Apple Silicon</text>
+<g transform="translate(24,60)">
+<rect width="308" height="282" rx="16" fill="#fff"/>
+<text x="20" y="36" class="num">01</text><text x="58" y="37" class="head">Drag to install</text>
+<rect x="15" y="60" width="278" height="156" rx="12" fill="#f6f7fc" stroke="#e2e5f0"/>
+<text x="154" y="255" text-anchor="middle" class="dim">Open from Applications</text>
+<rect x="45" y="98" width="60" height="60" rx="15" fill="#5351cc"/>
+<path d="M56 125v7m9-15v22m10-30v38m10-29v20m9-13v6" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M124 128h51m-10-10 10 10-10 10" fill="none" stroke="#655ed6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193 111q0-6 6-6h19l8 8h33q5 0 5 6v32h-71Z" fill="#4592d4"/>
+<rect x="193" y="117" width="71" height="38" rx="5" fill="#75c5fc"/>
+<g text-anchor="middle"><text x="75" y="185" class="dim">SayMyName</text><text x="228" y="185" class="dim">Applications</text></g></g>
+<g transform="translate(346,60)">
+<rect width="308" height="282" rx="16" fill="#fff"/>
+<text x="20" y="36" class="num">02</text><text x="58" y="37" class="head">If blocked</text>
+<rect x="15" y="60" width="278" height="156" rx="12" fill="#f6f7fc" stroke="#e2e5f0"/>
+<text x="154" y="255" text-anchor="middle" class="dim">Verify the download first</text>
+<text x="32" y="92">Privacy &amp; Security</text>
+<path d="M32 106h244" stroke="#d5daeb"/><text x="32" y="134" class="dim">SayMyName</text>
+<rect x="110" y="151" width="164" height="39" rx="10" fill="#5351cc"/>
+<text x="192" y="176" text-anchor="middle" class="btn">Open Anyway</text></g>
+<g transform="translate(668,60)">
+<rect width="308" height="282" rx="16" fill="#fff"/>
+<text x="20" y="36" class="num">03</text><text x="58" y="37" class="head">First launch</text>
+<rect x="15" y="60" width="278" height="156" rx="12" fill="#f6f7fc" stroke="#e2e5f0"/>
+<text x="154" y="255" text-anchor="middle" class="dim">No API key for local dictation</text>
+<circle cx="39" cy="83" r="10" fill="#d6f4e9"/><path d="M34 83l4 4 7-9" stroke="#117751" fill="none" stroke-width="2.2"/><text x="59" y="88" class="dim">Download SenseVoice</text><circle cx="39" cy="117" r="10" fill="#d6f4e9"/><path d="M34 117l4 4 7-9" stroke="#117751" fill="none" stroke-width="2.2"/><text x="59" y="122" class="dim">Mic and Accessibility</text><circle cx="39" cy="151" r="10" fill="#d6f4e9"/><path d="M34 151l4 4 7-9" stroke="#117751" fill="none" stroke-width="2.2"/><text x="59" y="156" class="dim">Right ⌥: Input Monitoring</text><circle cx="39" cy="185" r="10" fill="#d6f4e9"/><path d="M34 185l4 4 7-9" stroke="#117751" fill="none" stroke-width="2.2"/><text x="59" y="190" class="dim">Try dictation</text></g>
+</svg>
