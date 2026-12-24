@@ -13,7 +13,9 @@ protocol SpeechRecognizing {
 
 #if canImport(WhisperKit)
   import CoreML
-  import WhisperKit
+  // WhisperKit's class is not yet marked Sendable in the pinned revision;
+  // the instance is stored and used only on the MainActor.
+  @preconcurrency import WhisperKit
 
   @MainActor
   final class WhisperKitASREngine: SpeechRecognizing {
